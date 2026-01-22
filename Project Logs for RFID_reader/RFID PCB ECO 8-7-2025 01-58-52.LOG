@@ -1,0 +1,12 @@
+Change Component Description : Designator=V1 Old Description=MOSFET, Power,N-Ch,VDSS 55V,RDS(ON) 0.027Ohm,ID 42A,D-Pak (TO-252AA),PD 110W New Description=MOSFET, Power,N-Ch,VDSS 55V,RDS(ON) 0.027Ohm,ID 42A,D-Pak (TO-252AA),PD 110W | Infineon IRLR2905PBF
+Change Component Description : Designator=D9 Old Description=SMAJ58A, Uni-Directional TVS Diode, 400W, 2-Pin DO-214AC New Description=SMAJ58A, Uni-Directional TVS Diode, 400W, 2-Pin DO-214AC | Littelfuse SMAJ58A
+Change Component Description : Designator=D10 Old Description=SMAJ58A, Uni-Directional TVS Diode, 400W, 2-Pin DO-214AC New Description=SMAJ58A, Uni-Directional TVS Diode, 400W, 2-Pin DO-214AC | Littelfuse SMAJ58A
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=RGB(132, 109, 0)
+Change Net Color : Old Net Color=RGB(0, 190, 0) New Net Color=RGB(110, 255, 110)
+Change Net Color : Old Net Color=RGB(0, 190, 0) New Net Color=Default
+Change Net Color : Old Net Color=RGB(0, 190, 0) New Net Color=RGB(110, 255, 110)
+Change Net Color : Old Net Color=RGB(0, 190, 0) New Net Color=RGB(110, 255, 110)
+Change Net Color : Old Net Color=RGB(0, 190, 0) New Net Color=RGB(110, 255, 110)
+Change Net Color : Old Net Color=RGB(0, 190, 0) New Net Color=RGB(110, 255, 110)
+Change Net Color : Old Net Color=RGB(0, 190, 0) New Net Color=RGB(110, 255, 110)
+Change Net Color : Old Net Color=RGB(0, 190, 0) New Net Color=RGB(110, 255, 110)

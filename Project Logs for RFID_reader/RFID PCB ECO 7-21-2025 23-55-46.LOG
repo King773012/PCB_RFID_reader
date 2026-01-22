@@ -1,0 +1,8 @@
+Change Component Footprint: Designator=J2 Old Footprint=CONN_RJ45-8Z New Footprint=RJLSE4118101
+Change component parameters: Designator = "J2" ("J2"); Footprint = "CONN_RJ45-8Z"; UniqueID = "\YDZWMFVY" ("\YDZWMFVY")
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/rjlse4x1xx01.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Geometry.Height"; Value = "12.32mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Amphenol Communications Solutions"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "RJLSE4118101"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "523-RJLSE4118101"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Amphenol-Commercial-Products/RJLSE4118101?qs=ghqBkJb31dm3b7Lq2U4GRg%3D%3D"; VariantName = "[No Variations]"

@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=PA14_JTCK Pin=J1-01
+Removed Pin From Net: NetName=NRST Pin=J1-02
+Removed Pin From Net: NetName=PA13_JT MS Pin=J1-03
+Removed Pin From Net: NetName=GND Pin=J1-04
+Change Component Footprint: Designator=J1 Old Footprint=SAMTEC_TSW-104-08-L-S-LL New Footprint=2.54MM HEADER 2*2PIN
+Added Pin To Net: NetName=PA14_JTCK Pin=J1-1
+Added Pin To Net: NetName=NRST Pin=J1-2
+Added Pin To Net: NetName=PA13_JT MS Pin=J1-3
+Added Pin To Net: NetName=GND Pin=J1-4

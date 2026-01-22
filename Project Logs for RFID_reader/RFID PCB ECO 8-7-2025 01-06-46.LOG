@@ -1,0 +1,13 @@
+Add Differential Pair: Number of nets in differential pair E_RMII_RX_ERR is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair ERMII_RXD0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair ERMII_RXD1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair ERMII_TXD0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair ERMII_TXD1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair ERMII_TXEN is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair RMII_RX_ERR is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair RMII_RXD0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair RMII_RXD1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair RMII_TXD0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair RMII_TXD1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair RMII_TXEN is 1 instead of 2
+Added Class: Name=DIF_Ethernet

@@ -1,0 +1,30 @@
+Added Component: Designator=D6(DIOM4325X250N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/SK34A/taiwan/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Taiwan Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "SK34A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMA-2 Taiwan Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/SK34A/taiwan/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J3(SAMTEC_MTSW-106-08-S-S-245)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "MTSW-106-08-S-S-245"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin BT1-NEG
+Add Pin To Net: Unknown Pin: Pin BT1-POS
+Add Pin To Net: Unknown Pin: Pin D1-C
+Add Pin To Net: Unknown Pin: Pin D2-C
+Add Pin To Net: Unknown Pin: Pin D3-C
+Add Pin To Net: Unknown Pin: Pin D4-C
+Added Pin To Net: NetName=NetD6_A Pin=D6-A
+Added Pin To Net: NetName=VCC5v Pin=D6-C
+Added Pin To Net: NetName=NetD6_A Pin=J3-01
+Added Pin To Net: NetName=GND Pin=J3-02
+Added Pin To Net: NetName=NetD7_3 Pin=J3-03
+Added Pin To Net: NetName=NetD7_4 Pin=J3-04
+Added Pin To Net: NetName=RS_A Pin=J3-05
+Added Pin To Net: NetName=RS_B Pin=J3-06
+Added Member To Class: ClassName=02_POWER Member=Component D6 1N4007
+Added Member To Class: ClassName=02_POWER Member=Component J3 CONN_6_SMD_1.25mm

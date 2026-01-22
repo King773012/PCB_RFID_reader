@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=FPRINT_SPI2_SCK_2 Pin=R3-2
+Removed Pin From Net: NetName=FPRINT_SPI2_MISO_2 Pin=R5-2
+Added Pin To Net: NetName=FPRINT_SPI2_MISO Pin=R5-2
+Added Net: Name=FPRINT_SPI2_MISO
+Added Pin To Net: NetName=FPRINT_SPI2_SCK Pin=R3-2
+Added Net: Name=FPRINT_SPI2_SCK

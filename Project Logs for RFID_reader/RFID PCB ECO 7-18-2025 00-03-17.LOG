@@ -1,0 +1,265 @@
+Removed Pin From Net: NetName=VBAT Pin=BT?-1
+Removed Pin From Net: NetName=GND Pin=BT?-2
+Removed Pin From Net: NetName=NetC54_1 Pin=Y4-4
+Removed Member From Class: ClassName=00_STM32 Member=BT?
+Change Component Comment : Designator=L2 Old Comment= 742792040 New Comment=742792040
+Change Component Comment : Designator=L5 Old Comment= 742792040 New Comment=742792040
+Change Component Comment : Designator=Y4 Old Comment=C3E-12.000-18-3030-X-R New Comment=27.12MHz
+Added Component: Designator=C2A(tu 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004554"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? 0805 10P 10% 50V"; VariantName = "[No Variations]"
+Added Component: Designator=C2B(tu 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004554"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? 0805 10P 10% 50V"; VariantName = "[No Variations]"
+Added Component: Designator=C56(tu 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004560"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? 0805 22P 10% 50V"; VariantName = "[No Variations]"
+Added Component: Designator=C57(tu 1206)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004547"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? 1206 22P 10% 50V"; VariantName = "[No Variations]"
+Added Component: Designator=C58(tu 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004554"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? 0805 10P 10% 50V"; VariantName = "[No Variations]"
+Added Component: Designator=C59(tu 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004554"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? 0805 10P 10% 50V"; VariantName = "[No Variations]"
+Added Component: Designator=C60(tu 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004554"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? 0805 10P 10% 50V"; VariantName = "[No Variations]"
+Added Component: Designator=C61(tu 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004554"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? 0805 10P 10% 50V"; VariantName = "[No Variations]"
+Added Component: Designator=C62(tu 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004554"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? 0805 10P 10% 50V"; VariantName = "[No Variations]"
+Added Component: Designator=C63(tu 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004554"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? 0805 10P 10% 50V"; VariantName = "[No Variations]"
+Added Component: Designator=C64(tu 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004554"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? 0805 10P 10% 50V"; VariantName = "[No Variations]"
+Added Component: Designator=C65(tu 1206)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH007538"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? 1206 4.7nF 50V NPO"; VariantName = "[No Variations]"
+Added Component: Designator=C66(tu 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004554"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? 0805 10P 10% 50V"; VariantName = "[No Variations]"
+Added Component: Designator=L6(L-0805)
+Added Component: Designator=L7(L-0805)
+Added Component: Designator=L8(L-0805)
+Added Component: Designator=L9(L-0805)
+Added Component: Designator=L10(L-0805)
+Added Component: Designator=L11(L-0805)
+Added Component: Designator=R51(tro smd 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004177"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 1R"; VariantName = "[No Variations]"
+Added Component: Designator=R52(tro smd 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004177"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 1R"; VariantName = "[No Variations]"
+Added Component: Designator=R53(tro smd 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004177"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 1R"; VariantName = "[No Variations]"
+Added Component: Designator=RRX1(tro smd 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH005231"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 5% 1.2k"; VariantName = "[No Variations]"
+Added Component: Designator=RRX2(tro smd 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH005231"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 5% 1.2k"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin D1-C
+Add Pin To Net: Unknown Pin: Pin D2-C
+Add Pin To Net: Unknown Pin: Pin D3-C
+Add Pin To Net: Unknown Pin: Pin D4-C
+Added Pin To Net: NetName=VCC5v Pin=L6-1
+Added Pin To Net: NetName=GND Pin=L10-2
+Added Pin To Net: NetName=VCC5v Pin=L11-2
+Added Pin To Net: NetName=VCC5v Pin=R51-2
+Added Pin To Net: NetName=SSI_0 Pin=R53-1
+Added Pin To Net: NetName=UART_RX Pin=U6-12
+Added Pin To Net: NetName=UART_TX Pin=U6-14
+Added Pin To Net: NetName=SPI_SS Pin=U6-15
+Added Pin To Net: NetName=SPI_MISO Pin=U6-16
+Added Pin To Net: NetName=SPI_MOSI Pin=U6-17
+Added Pin To Net: NetName=SPI_SCK Pin=U6-18
+Added Pin To Net: NetName=SSI_0 Pin=U6-19
+Added Pin To Net: NetName=NetC55_2 Pin=U6-29
+Added Pin To Net: NetName=NetC54_2 Pin=U6-30
+Added Pin To Net: NetName=GND_A Pin=C56-2
+Added Pin To Net: NetName=GND_A Pin=C57-2
+Added Pin To Net: NetName=GND_A Pin=C58-2
+Added Pin To Net: NetName=GND_A Pin=C60-2
+Added Pin To Net: NetName=GND_A Pin=C61-1
+Added Pin To Net: NetName=GND_A Pin=C63-2
+Added Pin To Net: NetName=GND_A Pin=C64-2
+Added Pin To Net: NetName=GND_A Pin=C65-2
+Added Pin To Net: NetName=GND_A Pin=C66-2
+Added Pin To Net: NetName=GND_A Pin=L10-1
+Added Pin To Net: NetName=GND_A Pin=R52-2
+Added Pin To Net: NetName=GND_A Pin=R53-2
+Added Pin To Net: NetName=GND_A Pin=U6-3
+Added Pin To Net: NetName=GND_A Pin=U6-4
+Added Pin To Net: NetName=GND_A Pin=U6-7
+Added Pin To Net: NetName=GND_A Pin=U6-8
+Added Pin To Net: NetName=GND_A Pin=U6-10
+Added Pin To Net: NetName=GND_A Pin=U6-11
+Added Pin To Net: NetName=GND_A Pin=U6-22
+Added Pin To Net: NetName=GND_A Pin=U6-23
+Added Pin To Net: NetName=GND_A Pin=U6-24
+Added Pin To Net: NetName=GND_A Pin=U6-25
+Added Pin To Net: NetName=GND_A Pin=U6-26
+Added Pin To Net: NetName=GND_A Pin=U6-27
+Added Pin To Net: NetName=GND_A Pin=U6-28
+Added Pin To Net: NetName=GND_A Pin=U6-31
+Added Pin To Net: NetName=GND_A Pin=U6-33
+Added Pin To Net: NetName=GND_A Pin=Y4-4
+Added Net: Name=GND_A
+Added Pin To Net: NetName=NetC2A_1 Pin=C2A-1
+Added Pin To Net: NetName=NetC2A_1 Pin=C2B-1
+Added Pin To Net: NetName=NetC2A_1 Pin=C62-1
+Added Pin To Net: NetName=NetC2A_1 Pin=RRX2-1
+Added Net: Name=NetC2A_1
+Added Pin To Net: NetName=NetC2A_2 Pin=C2A-2
+Added Pin To Net: NetName=NetC2A_2 Pin=C2B-2
+Added Pin To Net: NetName=NetC2A_2 Pin=C59-1
+Added Pin To Net: NetName=NetC2A_2 Pin=RRX1-1
+Added Net: Name=NetC2A_2
+Added Pin To Net: NetName=NetC56_1 Pin=C56-1
+Added Pin To Net: NetName=NetC56_1 Pin=C57-1
+Added Pin To Net: NetName=NetC56_1 Pin=C58-1
+Added Pin To Net: NetName=NetC56_1 Pin=L7-2
+Added Pin To Net: NetName=NetC56_1 Pin=U6-32
+Added Net: Name=NetC56_1
+Added Pin To Net: NetName=NetC59_2 Pin=C59-2
+Added Pin To Net: NetName=NetC59_2 Pin=C60-1
+Added Pin To Net: NetName=NetC59_2 Pin=L8-1
+Added Net: Name=NetC59_2
+Added Pin To Net: NetName=NetC61_2 Pin=C61-2
+Added Pin To Net: NetName=NetC61_2 Pin=C62-2
+Added Pin To Net: NetName=NetC61_2 Pin=L9-1
+Added Net: Name=NetC61_2
+Added Pin To Net: NetName=NetC63_1 Pin=C63-1
+Added Pin To Net: NetName=NetC63_1 Pin=U6-9
+Added Net: Name=NetC63_1
+Added Pin To Net: NetName=NetC64_1 Pin=C64-1
+Added Pin To Net: NetName=NetC64_1 Pin=C65-1
+Added Pin To Net: NetName=NetC64_1 Pin=C66-1
+Added Pin To Net: NetName=NetC64_1 Pin=L11-1
+Added Pin To Net: NetName=NetC64_1 Pin=U6-13
+Added Net: Name=NetC64_1
+Added Pin To Net: NetName=NetL6_2 Pin=L6-2
+Added Pin To Net: NetName=NetL6_2 Pin=L7-1
+Added Net: Name=NetL6_2
+Added Pin To Net: NetName=NetL8_2 Pin=L8-2
+Added Pin To Net: NetName=NetL8_2 Pin=U6-1
+Added Net: Name=NetL8_2
+Added Pin To Net: NetName=NetL9_2 Pin=L9-2
+Added Pin To Net: NetName=NetL9_2 Pin=U6-2
+Added Net: Name=NetL9_2
+Added Pin To Net: NetName=NetR51_1 Pin=R51-1
+Added Pin To Net: NetName=NetR51_1 Pin=U6-21
+Added Net: Name=NetR51_1
+Added Pin To Net: NetName=NetR52_1 Pin=R52-1
+Added Pin To Net: NetName=NetR52_1 Pin=U6-20
+Added Net: Name=NetR52_1
+Added Pin To Net: NetName=NetRRX1_2 Pin=RRX1-2
+Added Pin To Net: NetName=NetRRX1_2 Pin=U6-5
+Added Net: Name=NetRRX1_2
+Added Pin To Net: NetName=NetRRX2_2 Pin=RRX2-2
+Added Pin To Net: NetName=NetRRX2_2 Pin=U6-6
+Added Net: Name=NetRRX2_2
+Added Member To Class: ClassName=03_RFID Member=Component C2A  150pF/50V
+Added Member To Class: ClassName=03_RFID Member=Component C2B  150pF/50V
+Added Member To Class: ClassName=03_RFID Member=Component C56 100nF/50v
+Added Member To Class: ClassName=03_RFID Member=Component C57 1uF/50v
+Added Member To Class: ClassName=03_RFID Member=Component C58 10nF/50v
+Added Member To Class: ClassName=03_RFID Member=Component C59  82pF/50V
+Added Member To Class: ClassName=03_RFID Member=Component C60 180pF/50V
+Added Member To Class: ClassName=03_RFID Member=Component C61 180pF/50V
+Added Member To Class: ClassName=03_RFID Member=Component C62  82pF/50V
+Added Member To Class: ClassName=03_RFID Member=Component C63 1nF/50V
+Added Member To Class: ClassName=03_RFID Member=Component C64 10nF/50V
+Added Member To Class: ClassName=03_RFID Member=Component C65 1uF/50V
+Added Member To Class: ClassName=03_RFID Member=Component C66 100nF/50V
+Added Member To Class: ClassName=03_RFID Member=Component L6 742792042
+Added Member To Class: ClassName=03_RFID Member=Component L7 742792093
+Added Member To Class: ClassName=03_RFID Member=Component L8 742792042
+Added Member To Class: ClassName=03_RFID Member=Component L9 742792042
+Added Member To Class: ClassName=03_RFID Member=Component L10 742792042
+Added Member To Class: ClassName=03_RFID Member=Component L11 742792042
+Added Member To Class: ClassName=03_RFID Member=Component R51 3.3k 1%
+Added Member To Class: ClassName=03_RFID Member=Component R52 3.3k 1%
+Added Member To Class: ClassName=03_RFID Member=Component R53 3.3k 
+Added Member To Class: ClassName=03_RFID Member=Component RRX1 330R
+Added Member To Class: ClassName=03_RFID Member=Component RRX2 330R
+Added Rule: Name=Schematic Supply Nets_3

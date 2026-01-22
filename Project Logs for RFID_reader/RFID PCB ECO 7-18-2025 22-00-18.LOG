@@ -1,0 +1,10 @@
+Added Component: Designator=BZ1(BUZ-SMD_BUZZER)
+Add Component: Footprint Not Found SOT95P280X125-3N
+Added Pin To Net: NetName=VCC5v Pin=BZ1-2
+Add Pin To Net: Unknown Pin: Pin Q1-1
+Add Pin To Net: Unknown Pin: Pin Q1-2
+Added Pin To Net: NetName=NetBZ1_1 Pin=BZ1-1
+Added Pin To Net: NetName=NetBZ1_1 Pin=D10-A
+Added Net: Name=NetBZ1_1
+Added Member To Class: ClassName=00_STM32 Member=Component BZ1 Buzzer
+Add Class Member: Failed to add class member : Component Q1 C1815

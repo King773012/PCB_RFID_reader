@@ -1,0 +1,6 @@
+Record=TopLevelDocument|FileName=00_STM32.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=00_STM32.SchDoc|FileName=01_LAN.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=00_STM32.SchDoc|FileName=02_POWER.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=00_STM32.SchDoc|FileName=03_RFID.SchDoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=00_STM32.SchDoc|FileName=04_FINGERPRINT.SchDoc|SheetNumber=5
+Record=NoMainPathDocument|SourceDocument=00_STM32.SchDoc|FileName=05.SchDoc|SheetNumber=6

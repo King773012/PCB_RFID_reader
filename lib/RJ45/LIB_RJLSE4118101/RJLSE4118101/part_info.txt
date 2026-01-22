@@ -1,0 +1,9 @@
+Manufacturer=Amphenol Communications Solutions
+PartNumber=RJLSE4118101
+PartCategory=Connector
+PackageCategory=Other
+PinCount=10
+Version=8.2
+Released=2020-12-02 10:26:41
+Downloaded=2025-07-21 17:12:52
+3D=Y

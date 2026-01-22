@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=TX- Pin=J2-2
+Removed Pin From Net: NetName=TX+ Pin=J2-3
+Removed Pin From Net: NetName=RX- Pin=J2-5
+Removed Pin From Net: NetName=RX+ Pin=J2-6
+Removed Member From Class: ClassName=00_STM32 Member=J2

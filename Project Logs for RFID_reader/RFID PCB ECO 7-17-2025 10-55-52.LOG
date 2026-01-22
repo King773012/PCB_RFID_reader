@@ -1,0 +1,56 @@
+Added Component: Designator=D5(SOIC245P670X290-4N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MB10S/Onsemi/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "ON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "MB10S"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOIC-4 ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MB10S/Onsemi/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add Component: Footprint Not Found DIOM4325X250N
+Added Component: Designator=D7(SOIC245P670X290-4N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MB10S/Onsemi/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "ON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "MB10S"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOIC-4 ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MB10S/Onsemi/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add Component: Footprint Not Found SAMTEC_MTSW-106-08-S-S-245
+Added Component: Designator=XF1(XFMR-SMD_16P-L12.8-W6.9-P1.27-LS9.5-BL)
+Add Pin To Net: Unknown Pin: Pin BT1-NEG
+Add Pin To Net: Unknown Pin: Pin BT1-POS
+Add Pin To Net: Unknown Pin: Pin D1-C
+Add Pin To Net: Unknown Pin: Pin D2-C
+Add Pin To Net: Unknown Pin: Pin D3-C
+Add Pin To Net: Unknown Pin: Pin D4-C
+Added Pin To Net: NetName=POE_IN+ Pin=D5-1
+Added Pin To Net: NetName=POE_IN- Pin=D5-2
+Added Pin To Net: NetName=NetD5_3 Pin=D5-3
+Added Pin To Net: NetName=NetD5_4 Pin=D5-4
+Add Pin To Net: Unknown Pin: Pin D6-A
+Add Pin To Net: Unknown Pin: Pin D6-C
+Added Pin To Net: NetName=POE_IN+ Pin=D7-1
+Added Pin To Net: NetName=POE_IN- Pin=D7-2
+Added Pin To Net: NetName=NetD7_3 Pin=D7-3
+Added Pin To Net: NetName=NetD7_4 Pin=D7-4
+Add Pin To Net: Unknown Pin: Pin J3-01
+Add Pin To Net: Unknown Pin: Pin J3-02
+Add Pin To Net: Unknown Pin: Pin J3-03
+Add Pin To Net: Unknown Pin: Pin J3-04
+Add Pin To Net: Unknown Pin: Pin J3-05
+Add Pin To Net: Unknown Pin: Pin J3-06
+Added Pin To Net: NetName=W_RXP_TRANS Pin=XF1-1
+Added Pin To Net: NetName=RMII_33A Pin=XF1-2
+Added Pin To Net: NetName=W_RXN_TRANS Pin=XF1-3
+Added Pin To Net: NetName=W_TXP_TRANS Pin=XF1-6
+Added Pin To Net: NetName=RMII_33A Pin=XF1-7
+Added Pin To Net: NetName=W_TXN_TRANS Pin=XF1-8
+Added Pin To Net: NetName=TX- Pin=XF1-9
+Added Pin To Net: NetName=NetD5_3 Pin=XF1-10
+Added Pin To Net: NetName=TX+ Pin=XF1-11
+Added Pin To Net: NetName=RX- Pin=XF1-14
+Added Pin To Net: NetName=NetD5_4 Pin=XF1-15
+Added Pin To Net: NetName=RX+ Pin=XF1-16
+Added Member To Class: ClassName=02_POWER Member=Component D5 MB10S
+Add Class Member: Failed to add class member : Component D6 1N4007
+Added Member To Class: ClassName=02_POWER Member=Component D7 MB10S
+Add Class Member: Failed to add class member : Component J3 CONN_6_SMD_1.25mm
+Added Member To Class: ClassName=02_POWER Member=Component XF1 MS10232NL

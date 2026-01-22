@@ -1,0 +1,7 @@
+Added Component: Designator=Y3(F535L-50)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ASFL1-24.000MHZ-L-T/Abracon/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ASFL1-24.000MHZ-L-T/Abracon/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin BT1-NEG
+Add Pin To Net: Unknown Pin: Pin BT1-POS
+Added Member To Class: ClassName=00_STM32 Member=Component Y3 F535L-50

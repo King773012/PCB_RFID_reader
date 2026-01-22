@@ -1,0 +1,22 @@
+Removed Pin From Net: NetName=VCC3v3 Pin=R33-1
+Removed Pin From Net: NetName=VCC3v3 Pin=R35-1
+Change Component Description : Designator=V1 Old Description=MOSFET, Power,N-Ch,VDSS 55V,RDS(ON) 0.027Ohm,ID 42A,D-Pak (TO-252AA),PD 110W New Description=MOSFET, Power,N-Ch,VDSS 55V,RDS(ON) 0.027Ohm,ID 42A,D-Pak (TO-252AA),PD 110W | Infineon IRLR2905PBF
+Change Component Description : Designator=D9 Old Description=SMAJ58A, Uni-Directional TVS Diode, 400W, 2-Pin DO-214AC New Description=SMAJ58A, Uni-Directional TVS Diode, 400W, 2-Pin DO-214AC | Littelfuse SMAJ58A
+Change Component Description : Designator=D10 Old Description=SMAJ58A, Uni-Directional TVS Diode, 400W, 2-Pin DO-214AC New Description=SMAJ58A, Uni-Directional TVS Diode, 400W, 2-Pin DO-214AC | Littelfuse SMAJ58A
+Added Component: Designator=H1(HOLD_VIA)
+Added Component: Designator=H2(HOLD_VIA)
+Added Component: Designator=H3(HOLD_VIA)
+Added Component: Designator=H4(HOLD_VIA)
+Added Pin To Net: NetName=NetR33_1 Pin=R33-1
+Added Pin To Net: NetName=NetR33_1 Pin=R35-1
+Added Net: Name=NetR33_1
+Added Pin To Net: NetName=SHIELDING Pin=H1-1
+Added Pin To Net: NetName=SHIELDING Pin=H2-1
+Added Pin To Net: NetName=SHIELDING Pin=H3-1
+Added Pin To Net: NetName=SHIELDING Pin=H4-1
+Added Net: Name=SHIELDING
+Added Member To Class: ClassName=05 Member=Component H1 M3
+Added Member To Class: ClassName=05 Member=Component H2 M3
+Added Member To Class: ClassName=05 Member=Component H3 M3
+Added Member To Class: ClassName=05 Member=Component H4 M3
+Added Rule: Name=Schematic Supply Nets_8

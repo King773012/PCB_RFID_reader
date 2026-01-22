@@ -1,0 +1,16 @@
+Change Component Footprint: Designator=Y? Old Footprint=XTAL_CM7V-T1A-32.768KHZ-7PF-10PPM-TA-QC New Footprint=XTAL_ABS07-120-32.7-T
+Change Component Comment : Designator=Y? Old Comment=CM7V-T1A-32.768KHZ-7PF-10PPM-TA-QC New Comment=ABS07-120-32.7-T
+Change component parameters: Designator = "Y?" ("Y?"); Footprint = "XTAL_CM7V-T1A-32.768KHZ-7PF-10PPM-TA-QC"; UniqueID = "\OZVTZCRZ" ("\OZVTZCRZ")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Not in stock"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ABS07-120-32.7-T/Abracon/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "ABRACON"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "ABS07-120-32.7-T"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ABS07-120-32.7-T/Abracon/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Member To Class: ClassName=00_STM32 Member=Component C? 22pF
+Added Member To Class: ClassName=00_STM32 Member=Component C? 22pF
+Added Member To Class: ClassName=00_STM32 Member=Component C? 22pF
+Added Member To Class: ClassName=00_STM32 Member=Component R? 3k
+Added Member To Class: ClassName=00_STM32 Member=Component Y? C3E-12.000-18-3030-X-R

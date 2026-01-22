@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=VCC5v Pin=BZ1-2
+Change Component Footprint: Designator=BZ1 Old Footprint=BUZ-SMD_BUZZER New Footprint=WST-1205S
+Added Pin To Net: NetName=VCC5v Pin=BZ1-POS
+Added Pin To Net: NetName=NetBZ1_NEG Pin=BZ1-NEG
+Added Pin To Net: NetName=NetBZ1_NEG Pin=D10-A
+Added Pin To Net: NetName=NetBZ1_NEG Pin=Q1-3
+Added Net: Name=NetBZ1_NEG

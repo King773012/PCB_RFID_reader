@@ -1,0 +1,17 @@
+.RJLSE4118101 :1 ;Modular Jacks, Input Output Connectors, 8P8C, With Shield, Without LED
+RJLSE4118101
+*STM J
+*NGS
+*PNM 1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=MP1 10=MP2
+*PLB 1="1" 2="2" 3="3" 4="4" 5="5" 6="6" 7="7" 8="8" 9="MP1" 10="MP2"
+*MXP 10
+*DFN RJLSE4118101
+~!Mouser Part Number (523-RJLSE4118101)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Amphenol-Commercial-Products/RJLSE4118101?qs=ghqBkJb31dm3b7Lq2U4GRg%3D%3D)
+~!Manufacturer_Name (Amphenol Communications Solutions)
+~!Manufacturer_Part_Number (RJLSE4118101)
+~!Link Datasheet (https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/rjlse4x1xx01.pdf)
+~!Height (12.32mm)
+~!3D_Model (RJLSE4118101)
+RJLSE4118101
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 9.1!U 10.1!U 

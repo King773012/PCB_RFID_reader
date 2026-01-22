@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=W_RXN_TRANS Pin=C33-1
+Removed Pin From Net: NetName=W_RXN_TRANS Pin=R39-1
+Added Pin To Net: NetName=W_RXP_TRANS Pin=C33-1
+Added Pin To Net: NetName=W_RXP_TRANS Pin=R39-1

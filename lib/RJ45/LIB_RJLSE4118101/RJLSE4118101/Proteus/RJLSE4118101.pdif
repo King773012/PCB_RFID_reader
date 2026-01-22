@@ -1,0 +1,175 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "RJLSE4118101"
+   (description "Modular Jacks, Input Output Connectors, 8P8C, With Shield, Without LED")
+   (family "CON")
+   (package "RJLSE4118101")
+   (attribute "Datasheet Link" "https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/rjlse4x1xx01.pdf")
+   (attribute "Geometry.Height" "12.32mm")
+   (attribute "Mouser Part Number" "523-RJLSE4118101")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Amphenol-Commercial-Products/RJLSE4118101?qs=ghqBkJb31dm3b7Lq2U4GRg%3D%3D")
+   (attribute "Manufacturer_Name" "Amphenol Communications Solutions")
+   (attribute "Manufacturer_Part_Number" "RJLSE4118101")
+   (gate
+    (symbol "RJLSE4118101")
+    (pin "1" 1 PS)
+    (pin "2" 2 PS)
+    (pin "3" 3 PS)
+    (pin "4" 4 PS)
+    (pin "5" 5 PS)
+    (pin "6" 6 PS)
+    (pin "7" 7 PS)
+    (pin "8" 8 PS)
+    (pin "MP1" MP1 PS)
+    (pin "MP2" MP2 PS)
+   )
+  )
+  (symbol "RJLSE4118101"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 700 100) (pt 700 -800) (pt 200 -800) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 900 0) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 900 -100) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 900 -200) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 900 -300) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 900 -400) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 900 -500) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 900 -600) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 900 -700) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "RJLSE4118101"
+   (units MM)
+   (layer TASM
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt -7.945 7.527)
+      (pt 7.945 7.527)
+      (pt 7.945 -10.012)
+      (pt -7.945 -10.012)
+      (pt -7.945 7.527))))
+   (layer OCCA
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -10.58 11.012)
+      (pt 10.58 11.012)
+      (pt 10.58 -11.012)
+      (pt -10.58 -11.012)
+      (pt -10.58 11.012))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt -5.4 9.527)
+      (arc (pt -5.400 9.527) (pt -5.500 9.328) (pt -5.300 9.527) (start 180.0) (sweep 90.0))
+      (pt -5.4 9.328)
+      (arc (pt -5.400 9.328) (pt -5.500 9.328) (pt -5.300 9.527) (start 180.0) (sweep -90.0))
+      (pt -5.4 9.527))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed false)
+      (pt -6 7.527)
+      (pt -8 7.527)
+      (pt -7.945 -1.973))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed false)
+      (pt 6 7.527)
+      (pt 7.945 7.527)
+      (pt 7.945 -1.973))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed false)
+      (pt 7.945 -6.973)
+      (pt 7.945 -10.012)
+      (pt -7.945 -10.012)
+      (pt -7.945 -6.973))))
+   (leg 1 (pt -4.445 7.637) (padstack 0))
+   (leg 2 (pt -3.175 7.637) (padstack 0))
+   (leg 3 (pt -1.905 7.637) (padstack 0))
+   (leg 4 (pt -0.635 7.637) (padstack 0))
+   (leg 5 (pt 0.635 7.637) (padstack 0))
+   (leg 6 (pt 1.905 7.637) (padstack 0))
+   (leg 7 (pt 3.175 7.637) (padstack 0))
+   (leg 8 (pt 4.445 7.637) (padstack 0))
+   (leg MP1 (pt -8.460 -4.543) (padstack 9))
+   (leg MP2 (pt 8.460 -4.543) (padstack 10))
+   (padstack 0
+    (plated false)
+    (pad (layer TCOP) (rectf 0.760 4.750 0 0 90.000))
+   )
+   (padstack 9
+    (plated false)
+    (pad (layer TCOP) (rectf 2.240 3.510 0 0 90.000))
+   )
+   (padstack 10
+    (plated false)
+    (pad (layer TCOP) (rectf 2.240 3.510 0 0 90.000))
+   )
+   (model "RJLSE4118101.stp"
+    (euler -90 0 180)
+    (offset 0 -9.029999732971191 0.18000000715255737)
+   )
+  )
+ )
+)

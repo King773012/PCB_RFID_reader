@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "RJLSE4118101"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "RJLSE4118101")
+        (spec "default")
+    )
+)

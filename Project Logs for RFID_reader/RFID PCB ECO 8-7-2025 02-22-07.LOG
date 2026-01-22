@@ -1,0 +1,11 @@
+Change Net Name : Old Net Name=RX+ New Net Name=RX_P
+Change Net Name : Old Net Name=RX- New Net Name=RX_N
+Change Net Name : Old Net Name=TX+ New Net Name=TX_P
+Change Net Name : Old Net Name=TX- New Net Name=TX_N
+Change Net Color : Old Net Color=RGB(255, 110, 255) New Net Color=Default
+Change Net Color : Old Net Color=RGB(255, 110, 255) New Net Color=Default
+Change Net Color : Old Net Color=RGB(255, 110, 255) New Net Color=Default
+Change Net Color : Old Net Color=RGB(255, 110, 255) New Net Color=Default
+Added Differential Pair: Name=RX
+Added Differential Pair: Name=TX
+Added Class: Name=DIFF_Ethernet

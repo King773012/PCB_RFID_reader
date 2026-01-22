@@ -1,0 +1,8 @@
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=RGB(255, 110, 255)
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=RGB(255, 110, 255)
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=RGB(255, 110, 255)
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=RGB(255, 110, 255)
+Add Differential Pair: Number of nets in differential pair RX+ is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair RX- is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair TX+ is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair TX- is 1 instead of 2

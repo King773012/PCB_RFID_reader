@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=NetANT1_1 Pin=ANT1-1
+Removed Pin From Net: NetName=NetANT1_2 Pin=ANT1-2
+Removed Member From Class: ClassName=03_RFID Member=ANT1
+Change Net Name : Old Net Name=NetANT1_1 New Net Name=NetC59_1
+Change Net Name : Old Net Name=NetANT1_2 New Net Name=NetC61_1

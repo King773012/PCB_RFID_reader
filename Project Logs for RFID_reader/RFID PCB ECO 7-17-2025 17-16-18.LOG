@@ -1,0 +1,16 @@
+Change Component Designator: OldDesignator=C? NewDesignator=C54
+Change Component Designator: OldDesignator=C? NewDesignator=C55
+Change Component Designator: OldDesignator=U? NewDesignator=U6
+Change Component Designator: OldDesignator=Y? NewDesignator=Y4
+Add Pin To Net: Unknown Pin: Pin BT1-NEG
+Add Pin To Net: Unknown Pin: Pin BT1-POS
+Add Pin To Net: Unknown Pin: Pin D1-C
+Add Pin To Net: Unknown Pin: Pin D2-C
+Add Pin To Net: Unknown Pin: Pin D3-C
+Add Pin To Net: Unknown Pin: Pin D4-C
+Change Net Name : Old Net Name=NetC?_1 New Net Name=NetC54_1
+Change Net Name : Old Net Name=NetC?_2 New Net Name=NetC54_2
+Added Pin To Net: NetName=NetC55_2 Pin=C55-2
+Added Pin To Net: NetName=NetC55_2 Pin=Y4-3
+Added Net: Name=NetC55_2
+Added Member To Class: ClassName=03_RFID Member=Component C54 18pF/50v

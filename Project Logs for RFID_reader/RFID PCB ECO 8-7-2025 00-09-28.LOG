@@ -1,0 +1,38 @@
+Change Net Name : Old Net Name=E_RMII_RX_ERR New Net Name=E_RMII_RX_ERR_N
+Change Net Name : Old Net Name=ERMII_RXD0 New Net Name=ERMII_RXD0_N
+Change Net Name : Old Net Name=ERMII_RXD1 New Net Name=ERMII_RXD1_N
+Change Net Name : Old Net Name=ERMII_TXD0 New Net Name=ERMII_TXD0_P
+Change Net Name : Old Net Name=ERMII_TXD1 New Net Name=ERMII_TXD1_P
+Change Net Name : Old Net Name=ERMII_TXEN New Net Name=ERMII_TXEN_P
+Change Net Name : Old Net Name=RMII_RX_ERR New Net Name=RMII_RX_ERR_N
+Change Net Name : Old Net Name=RMII_RXD0 New Net Name=RMII_RXD0_N
+Change Net Name : Old Net Name=RMII_RXD1 New Net Name=RMII_RXD1_N
+Change Net Name : Old Net Name=RMII_TXD0 New Net Name=RMII_TXD0_P
+Change Net Name : Old Net Name=RMII_TXD1 New Net Name=RMII_TXD1_P
+Change Net Name : Old Net Name=RMII_TXEN New Net Name=RMII_TXEN_P
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=RGB(132, 109, 0)
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=RGB(132, 109, 0)
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=RGB(255, 110, 255)
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=RGB(0, 190, 0)
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=RGB(255, 237, 122)
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=RGB(0, 190, 0)
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=RGB(255, 237, 122)
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=RGB(255, 110, 255)
+Change Net Color : Old Net Color=RGB(110, 255, 110) New Net Color=RGB(255, 110, 255)
+Change Net Color : Old Net Color=RGB(253, 131, 0) New Net Color=RGB(0, 190, 0)
+Change Net Color : Old Net Color=RGB(197, 0, 142) New Net Color=RGB(255, 237, 122)
+Change Net Color : Old Net Color=RGB(253, 131, 0) New Net Color=RGB(0, 190, 0)
+Change Net Color : Old Net Color=RGB(197, 0, 142) New Net Color=RGB(255, 237, 122)
+Change Net Color : Old Net Color=RGB(110, 255, 110) New Net Color=RGB(255, 110, 255)
+Add Differential Pair: Number of nets in differential pair E_RMII_RX_ERR is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair ERMII_RXD0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair ERMII_RXD1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair ERMII_TXD0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair ERMII_TXD1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair ERMII_TXEN is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair RMII_RX_ERR is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair RMII_RXD0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair RMII_RXD1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair RMII_TXD0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair RMII_TXD1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair RMII_TXEN is 1 instead of 2
